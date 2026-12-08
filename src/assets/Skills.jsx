@@ -26,186 +26,196 @@ import tools_icon from "../Images/tools.jpg";
 import bgImage from "../Images/coding_background.jpg"
 
 export default function Skills() {
-  const skills = [
-    {
-      name: "HTML",
-      percentage: 80,
-      type : 'frontend',
-      color: "bg-orange-500",
-      border: "border-orange-500",
-      badge: "text-orange-600",
-      icon: html_logo,
-    },
-    {
-      name: "CSS",
-      percentage: 70,
-      type : 'frontend',
-      color: "bg-blue-500",
-      border: "border-blue-500",
-      badge: "text-blue-400",
-      icon: css_logo,
-    },
-    {
-      name: "JavaScript",
-      percentage: 75,
-      type : 'frontend',
-      color: "bg-yellow-400",
-      border: "border-yellow-500",
-      badge: "text-yellow-300",
-      icon: javascript_logo,
-    },
-    {
-      name: "Bootstrap",
-      percentage: 80,
-      type : 'frontend',
-      color: "bg-violet-400",
-      border: "border-violet-500",
-      badge: "text-violet-300",
-      icon: bootstrap_logo,
-    },
-    {
-      name: "React",
-      percentage: 68,
-      type : 'frontend',
-      color: "bg-cyan-300",
-      border: "border-cyan-500",
-      badge: "text-cyan-300",
-      icon: react_logo,
-    },
-    {
-      name: "Tailwind",
-      percentage: 65,
-      type : 'frontend',
-      color: "bg-sky-400",
-      border: "border-sky-500",
-      badge: "text-sky-400",
-      icon: tailwind_logo,
-    },
-
-
-    {
-      name: "PHP",
-      percentage: 85,
-      type : 'backend',
-      color: "bg-indigo-400",
-      border: "border-indigo-500",
-      badge: "text-indigo-500",
-      icon: php_logo,
-    },
-    {
-      name: "Laravel",
-      percentage: 80,
-      type : 'backend',
-      color: "bg-red-400",
-      border: "border-red-500",
-      badge: "text-red-500",
-      icon: laravel_logo,
-    },
-    
-
-    {
-      name: "MySQL",
-      percentage: 80,
-      type : 'tools',
-      color: "bg-sky-500",
-      border: "border-sky-600",
-      badge: "text-sky-600",
-      icon: mysql_logo,
-    },
-    {
-      name: "github",
-      percentage: 75,
-      type : 'tools',
-      color: "bg-white",
-      border: "border-white",
-      badge: "bg-black text-white",
-      icon: github_logo
-    },
-    {
-      name: "AWS",
-      percentage: 60,
-      type : 'tools',
-      color: "bg-orange-400",
-      border: "border-orange-600",
-      badge: "text-orange-200 ",
-      icon: aws_logo,
-    },
-    
-  ];
-
-
-  const [skill_set,skill_get] = useState('frontend');
-
-
-  function skill_click_fun(event){
-    skill_get(event);
-  }
-
 
   
   return (
-    <div className="min-h-screen bg-slate-100 p-10"  style={{
-        backgroundImage: `url(${bgImage})`,
-        backgroundSize: "cover",
-        
-        
-      }}>
-      
-      <div className="flex justify-center gap-6 mb-10">
-       
-        <button onClick={()=>skill_click_fun('frontend')} className={`px-8 py-4 rounded-3xl ${skill_set === "frontend" ? "bg-gradient-to-t from-blue-500 to-purple-500 text-white":"text-black"} bg-white font-semibold shadow-lg flex flex-col items-center justify-center gap-1 hover:cursor-pointer`}>
-          <img src={code_icon} className="text-gray-50" style={{height:'30px',width:'30px'}}></img>
-          <span>Frontend</span>
-        </button>
-        
-
-        <button onClick={()=>skill_click_fun('backend')} className={`px-8 py-4 rounded-3xl ${skill_set === "backend" ? "bg-gradient-to-t from-blue-500 to-purple-500 text-white":"text-black"} bg-white shadow-md font-semibold flex flex-col items-center justify-center gap-1`}>
-            <img src={backend_icon} className="w-6 h-6" />
-            <span>Backend</span>
-        </button>
-
-        <button onClick={()=>skill_click_fun('tools')} className={`px-8 py-4 rounded-3xl  ${skill_set === "tools" ? "bg-gradient-to-t from-blue-500 to-purple-500 text-white":"text-black"} bg-white shadow-md font-semibold flex flex-col items-center justify-center gap-1`}>
-          <img src={tools_icon} className="text-gray-50 items-center" style={{height:'30px',width:'30px'}}></img>
-          <span>Tools & Others</span>
-        </button>
-      </div>
-
-      
-      
-      
-
-
-      <div className="space-y-8 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 ">
-        {skills.map((skill) => (
-          
-          skill.type === skill_set ? (
-          <div className="shadow-md hover:shadow-xl hover:-translate-y-1
-            transition-all duration-300 ">
-          <div className={`border-1 ${skill.border} p-4 m-4 rounded-lg grid grid-cols-3 bg-black`}>
-            <img src={skill.icon} className="w-16 h-16 "></img>
-            <div className="col-span-2">
-                <p className="text-white text-xl font-semibold">{skill.name}</p>
-                <div className="flex justify-center items-center gap-2">
-                    
-                    <div className="w-full h-4 bg-gray-200 rounded-full overflow-hidden">
-                    <div
-                      className={`${skill.color} h-full rounded-full transition-all duration-1000`}
-                      style={{ width: `${skill.percentage}%` }}
-                    />
-                  </div>
-                  <p className={`${skill.badge} text-xl font-semibold`}>{`${skill.percentage}%`}</p>
-                </div>
-                
-            </div>
-            
+    <section
+  id="skills"
+  className="py-20 px-4 sm:px-6 border-t border-white/5 relative bg-black" 
+>
+  <div className="max-w-7xl mx-auto relative">
+    <div className="flex items-center gap-4 mb-10">
+      <h2 className="text-2xl sm:text-3xl font-bold text-white">02. My Skills</h2>
+      <div className="h-[1px] bg-cyan-500/30 flex-1 max-w-xs" />
+    </div>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div
+        className="bg-[#111] border border-white/5 rounded-xl p-6 sm:p-8 hover:border-cyan-500/30 transition-all group"
+        style={{ opacity: 1, transform: "none" }}
+      >
+        <div className="flex items-center gap-4 mb-6">
+          <div className="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition-colors">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width={24}
+              height={24}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="lucide lucide-server"
+              aria-hidden="true"
+            >
+              <rect width={20} height={8} x={2} y={2} rx={2} ry={2} />
+              <rect width={20} height={8} x={2} y={14} rx={2} ry={2} />
+              <line x1={6} x2="6.01" y1={6} y2={6} />
+              <line x1={6} x2="6.01" y1={18} y2={18} />
+            </svg>
           </div>
+          <h3 className="text-lg font-bold text-cyan-300">Backend Development</h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            PHP
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Laravel
+          </span>          
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            REST API
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            MVC Architecture
+          </span>
+        </div>
       </div>
-
-          ) : null 
-        )
-      )
-        }
+      <div
+        className="bg-[#111] border border-white/5 rounded-xl p-6 sm:p-8 hover:border-cyan-500/30 transition-all group"
+        style={{ opacity: 1, transform: "none" }}
+      >
+        <div className="flex items-center gap-4 mb-6">
+          <div className="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition-colors">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width={24}
+              height={24}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="lucide lucide-globe"
+              aria-hidden="true"
+            >
+              <circle cx={12} cy={12} r={10} />
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+              <path d="M2 12h20" />
+            </svg>
+          </div>
+          <h3 className="text-lg font-bold text-cyan-300">Frontend Development</h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            HTML5
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            CSS3
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            JavaScript
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            bootstrap / Tailwind
+          </span> 
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            React.js
+          </span>          
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            AJAX
+          </span>
+        </div>
+      </div>
+      <div
+        className="bg-[#111] border border-white/5 rounded-xl p-6 sm:p-8 hover:border-cyan-500/30 transition-all group"
+        style={{ opacity: 1, transform: "none" }}
+      >
+        <div className="flex items-center gap-4 mb-6">
+          <div className="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition-colors">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width={24}
+              height={24}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="lucide lucide-database"
+              aria-hidden="true"
+            >
+              <ellipse cx={12} cy={5} rx={9} ry={3} />
+              <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+              <path d="M3 12A9 3 0 0 0 21 12" />
+            </svg>
+          </div>
+          <h3 className="text-lg font-bold text-cyan-300">Database &amp; Tools</h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            MySQL
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Git
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            GitHub
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Postman
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            cPanel
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Linux
+          </span>
+        </div>
+      </div>
+      <div
+        className="bg-[#111] border border-white/5 rounded-xl p-6 sm:p-8 hover:border-cyan-500/30 transition-all group"
+        style={{ opacity: 1, transform: "none" }}
+      >
+        <div className="flex items-center gap-4 mb-6">
+          <div className="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition-colors">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width={24}
+              height={24}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="lucide lucide-code-xml lucide-code-2"
+              aria-hidden="true"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" />
+            </svg>
+          </div>
+          <h3 className="text-lg font-bold text-cyan-300">AI &amp; Emerging Tech</h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            OpenAI API Integration
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Artificial Intelligence
+          </span>
+          <span className="px-3 py-1.5 rounded-md bg-white/5 text-gray-300 text-sm border border-white/5 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">
+            Gen AI (Learning)
+          </span>
+        </div>
       </div>
     </div>
+  </div>
+</section>
+
   );
 }

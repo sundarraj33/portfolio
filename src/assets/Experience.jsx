@@ -10,60 +10,52 @@ import Experience_logo from "../Images/exp.jpg";
 
 function Experience() {
   return (
-    <section
-      id="experience"
-      className="py-20 bg-gradient-to-b from-blue-50 to-white"
-    >
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="experience" className="py-20 px-4 sm:px-6 border-t border-white/5 relative bg-black">
+      <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center mb-14">
-         
-         <div className="flex items-center gap-2 text-center mx-auto bg-violet-200 text-center w-fit p-2 rounded-lg shadow shadow-violet-200 hover:cursor-pointer">
-            <img src={Experience_logo} className="w-6 h-6 text-violet-600"></img>
-            <p className="text-blue-600 font-semibold tracking-widest text-violet-600 ">            
-              EXPERIENCE
-            </p>
-         </div>
-          
-
-          <h2 className="text-4xl md:text-5xl font-bold mt-2">
-            Professional <span className="text-violet-600">Experience</span>
-          </h2>
-
-          <p className="text-gray-500 mt-4">
-            My journey as a Full Stack Developer
-          </p>
+        
+        <div className="text-center">         
+            <div className="flex items-center gap-4 mb-10">
+              <h2 className="text-2xl sm:text-3xl font-bold text-white ">03. Experience</h2>
+              <div className="h-[1px] bg-cyan-500/30 flex-1 max-w-xs" />
+            </div>          
         </div>
 
         {/* Experience Card */}
-        <div className="bg-white rounded-3xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+        <div className="bg-[#151515] border border-white/5 rounded-xl p-8 hover:border-cyan-500/30 transition-colors cursor-pointer">
 
           {/* Header */}
-          <div className="bg-gradient-to-r from-blue-600 to-sky-600 p-8 text-white">
+          <div className=" text-white bg-black p-4 ">
             <div className="flex flex-col lg:flex-row lg:justify-between gap-4">
 
               <div>
                 <h3 className="text-2xl md:text-3xl font-bold">
-                  Full Stack Developer
+                  PHP / Laravel Developer
                 </h3>
 
-                <p className="mt-2 text-blue-100 text-lg">
+                <p className="mt-2 text-cyan-400 text-lg">
                   National Instructional Media Institute
                 </p>
               </div>
 
               <div className="text-left lg:text-right">
-                <p className="text-blue-100 text-xl">
-                  📍 Chennai, India
-                </p>
-
-                <p className="text-blue-100 text-xl">
-                  📅 Mar 2022 - Present
-                </p>
+                
                 <div className="text-right">                  
-                  <p className="text-md font-semibold text-right text-green-700 bg-green-100 w-fit p-1 rounded-lg shadow"><span className="animate-ping rounded-full bg-sky-400 gap-2 text-green-100 gap-2">.</span> Current</p>
+                  <p className="inline-block px-4 py-2 m-2 rounded-full bg-white/5 border border-cyan-700 text-gray-300 text-base font-medium w-fit">4+ Years Experience</p>
                 </div>
+                
+                <div className="text-right">                  
+                  <p className="inline-block px-2 mx-2 text-gray-300 text-lg font-medium w-fit">
+                    Chennai, India
+                  </p>
+                </div>
+                
+
+                {/* <p className="text-blue-100 text-xl">
+                  📅 Mar 2022 - Present
+                </p> */}
+                
                 
               </div>
 
@@ -75,7 +67,7 @@ function Experience() {
           <div className="p-8">
 
             {/* Tech Stack */}
-            <div className="flex flex-wrap gap-3 mb-8">
+            {/* <div className="flex flex-wrap gap-3 mb-8">
 
               {[ 
                         {
@@ -118,36 +110,67 @@ function Experience() {
                           )
                         )}
 
-            </div>
+            </div> */}
 
             {/* Responsibilities */}
-            <div className="grid md:grid-cols-2 gap-5">
+            <div className=" gap-5">
+              
 
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i> Developed scalable full-stack web applications using
-                PHP, Laravel and MySQL.
-              </div>
+              <ul class="space-y-3 text-gray-400 text-sm sm:text-base leading-relaxed">
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Developed and maintained multiple e-commerce and informative websites using PHP, Laravel and CodeIgniter.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Built and integrated REST APIs for multiple web and mobile applications.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Worked on CRM and HRM software with multi-vendor architecture and separate databases.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Implemented dynamic features, database management and business-specific workflows.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Integrated OpenAI API into an examination platform to generate syllabus-based questions, analyze student test performance and provide AI-powered doubt resolution.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Secure REST API integration and backend optimization.</span>
+                </li>
+                                
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Collaborated with development teams and independently handled assigned projects.</span>
+                </li>
+                
+                <li class="flex items-start gap-3">
+                  <span class="text-cyan-500 mt-1 text-xs shrink-0">▶</span>
+                  <span>Worked on ongoing client requirements, debugging, optimization and application maintenance.</span>
+                </li>
+              </ul>
 
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i>  Secure REST API integration and backend optimization.
-              </div>
 
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i> JavaScript form validation and DOM manipulation.
-              </div>
+              
+            </div>
 
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i> Event handling and real-time user input validation.
-              </div>
 
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i> MySQL database design and query optimization.
-              </div>
-
-              <div className="bg-slate-50 rounded-xl p-5 hover:bg-blue-50 transition hover:cursor-pointer">
-                <i className="fa-regular fa-circle-check gap-2 text-purple-500"></i>  Analytics, code reviews and technical training.
-              </div>
-
+            <div class="flex flex-wrap gap-2 mt-6">
+              <span class="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg bg-white/5 text-gray-300 border border-white/10 cursor-pointer hover:border-cyan-600 hover:text-cyan-300">PHP</span>
+              <span class="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg bg-white/5 text-gray-300 border border-white/10 hover:border-cyan-600 hover:text-cyan-300">Laravel</span>              
+              <span class="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg bg-white/5 text-gray-300 border border-white/10 hover:border-cyan-600 hover:text-cyan-300">MySQL</span>
+              <span class="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg bg-white/5 text-gray-300 border border-white/10 hover:border-cyan-600 hover:text-cyan-300">REST API</span>
+              <span class="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg bg-white/5 text-gray-300 border border-white/10 hover:border-cyan-600 hover:text-cyan-300">JavaScript</span>
             </div>
 
           </div>

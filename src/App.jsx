@@ -4,6 +4,8 @@ import Contact_me from './assets/Contact_me'
 import Educations from './assets/Educations'
 import Experience from './assets/Experience'
 import Gettouch from './assets/Gettouch'
+import Footer from './assets/Footer'
+
 
 import Navbar from './assets/Navbar'
 import Skills from './assets/Skills'
@@ -16,20 +18,24 @@ function App() {
 
   return (
     <>
-     
+        <body className=''>
           <div className='container-fluid'>
               <Navbar />
               <Slider />
               <About />
-              <Experience />
-              <Educations />
+              
+              {/* <Educations /> */}
               {/* <Tech1 /> */}
               {/* <Tech_new /> */}
              
-              <Skills />
+              <Skills />   
+              <Experience />           
               {/* <Contact_me /> */}
               <Gettouch />
-          </div>          
+              <Footer />
+          </div>
+
+          </body>          
       
     </>
   )

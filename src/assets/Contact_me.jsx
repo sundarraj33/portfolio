@@ -1,35 +1,10 @@
 import { useState } from "react";
 
 function Contact_me() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    message: "",
-  });
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log("Form data:", formData);
-    setSubmitted(true);
-  };
-
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  if (submitted) {
-    return (
-      <div className="flex items-center justify-center min-h-screen">
-        <p className="text-green-600 text-xl font-medium">
-          ✅ Message sent! I'll get back to you soon.
-        </p>
-      </div>
-    );
-  }
-
+  
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-50">
+     <section id='contact' className="relative overflow-hidden bg-black">
+    <div id="" className="flex items-center justify-center min-h-screen bg-gray-50">
       <div className="bg-white border border-gray-200 rounded-2xl p-8 w-full max-w-md shadow-sm">
         <h2 className="text-2xl font-medium text-gray-900 mb-1">Contact me</h2>
         <p className="text-sm text-gray-500 mb-6">
@@ -82,6 +57,7 @@ function Contact_me() {
         </form>
       </div>
     </div>
+    </section>
   );
 }
 

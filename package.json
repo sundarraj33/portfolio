@@ -1,6 +1,6 @@
 {
-  "name": "myportfolio",
-  "homepage": "https://sundarraj33.github.io/portfolio/",
+  "name": "portfolio",
+  "homepage": "https://github.com/sundarraj33/portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
