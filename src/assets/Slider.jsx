@@ -12,7 +12,7 @@ function Slider() {
     >
 
       {/* Background Dots */}
-      <div className="absolute top-20 right-4 sm:right-10 md:right-32 grid grid-cols-5 gap-2 sm:gap-3 opacity-30">
+      <div className="absolute top-20 right-4 sm:right-10 md:right-32 grid grid-cols-5 gap-2 sm:gap-3 opacity-30 pointer-events-none">
         {[...Array(25)].map((_, i) => (
           <div
             key={i}
@@ -21,7 +21,7 @@ function Slider() {
         ))}
       </div>
 
-      <div className="absolute bottom-20 right-2 sm:right-12 grid grid-cols-5 gap-2 sm:gap-3 opacity-30 animate-bounce">
+      <div className="absolute bottom-20 right-2 sm:right-12 grid grid-cols-5 gap-2 sm:gap-3 opacity-30 animate-bounce pointer-events-none">
         {[...Array(25)].map((_, i) => (
           <div
             key={i}
@@ -43,50 +43,44 @@ function Slider() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center">
 
           {/* Left Side */}
-          <div className="text-center lg:text-left order-2 lg:order-1">
+          <div className="text-center lg:text-left min-w-0">
 
-            {/* Availability */}
+            {/* Availability Badge */}
             <div className="inline-flex items-center gap-2 border border-cyan-500/30 bg-cyan-500/10 px-3 sm:px-4 py-2 rounded-full mb-5 sm:mb-6 max-w-full">
 
               <span className="w-2 h-2 bg-cyan-400 rounded-full animate-pulse shrink-0" />
 
-              <span className="text-[10px] sm:text-sm text-cyan-300 font-medium tracking-wide">
+              <span className="text-xs sm:text-sm text-cyan-300 font-medium tracking-wide">
                 Software Engineer | Open to Opportunities
               </span>
 
             </div>
 
             {/* Name */}
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-500">
-
-              Sundar Raj
-
+            <h1 className="text-4xl min-[375px]:text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-500">
+              Sundar{" "}Raj
             </h1>
 
-            {/* Role */}
-            <h2 className="text-base sm:text-lg md:text-xl text-gray-300 mt-5 sm:mt-6 font-medium border-l-0 lg:border-l-4 border-cyan-500 lg:pl-4">
-
+            {/* Designation */}
+            <h2 className="text-base sm:text-xl text-gray-300 mt-5 sm:mt-6 font-medium border-l-4 border-cyan-500 pl-3 sm:pl-4 inline-block lg:block">
               Software Engineer & Backend Developer
-
             </h2>
 
             {/* Description */}
-            <p className="text-gray-400 text-sm sm:text-base mt-5 sm:mt-6 leading-7 sm:leading-8 max-w-xl mx-auto lg:mx-0">
-
+            <p className="text-gray-400 mt-5 sm:mt-6 leading-7 sm:leading-8 text-sm sm:text-base max-w-xl mx-auto lg:mx-0">
               Experienced Full Stack Developer with 4+ years of expertise in
               designing, developing and maintaining scalable web applications.
               Proficient in PHP, Laravel, JavaScript, MySQL and REST API.
-
             </p>
 
             {/* Buttons */}
-            <div className="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 mt-7 sm:mt-8">
+            <div className="flex flex-col min-[400px]:flex-row flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 mt-7 sm:mt-8">
 
               {/* Resume */}
               <a
                 href={`${import.meta.env.BASE_URL}sundarrajcs1gmail.pdf`}
                 download="Sundararaj_M_Resume.pdf"
-                className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-5 sm:px-8 py-3 rounded-xl shadow-lg hover:bg-blue-500 hover:scale-105 transition-all duration-300 text-sm sm:text-base"
+                className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-5 sm:px-8 py-3 rounded-xl shadow-lg hover:scale-105 hover:bg-blue-700 transition-all duration-300 text-sm sm:text-base"
               >
                 <i className="fa-solid fa-download" />
                 Download Resume
@@ -95,7 +89,7 @@ function Slider() {
               {/* Contact */}
               <a
                 href="mailto:sundarrajcs1@gmail.com"
-                className="inline-flex items-center justify-center gap-2 border-2 border-cyan-500 text-cyan-400 px-5 sm:px-8 py-3 rounded-xl hover:bg-cyan-500 hover:text-black transition-all duration-300 text-sm sm:text-base"
+                className="inline-flex items-center justify-center gap-2 border-2 border-blue-600 text-blue-500 px-5 sm:px-8 py-3 rounded-xl hover:bg-blue-600 hover:text-white transition-all duration-300 text-sm sm:text-base"
               >
                 <i className="fa-regular fa-paper-plane" />
                 Contact Me
@@ -103,8 +97,8 @@ function Slider() {
 
             </div>
 
-            {/* Social Links */}
-            <div className="flex justify-center lg:justify-start gap-4 mt-7 sm:mt-8">
+            {/* Social Icons */}
+            <div className="flex justify-center lg:justify-start gap-5 sm:gap-6 mt-7 sm:mt-8">
 
               <a
                 href="https://www.linkedin.com/in/sundar33"
@@ -115,7 +109,7 @@ function Slider() {
                 <img
                   src={linkedin}
                   alt="LinkedIn"
-                  className="w-9 h-9 sm:w-10 sm:h-10 object-cover rounded-lg hover:scale-110 transition"
+                  className="w-9 h-9 sm:w-10 sm:h-10 object-contain hover:scale-110 transition duration-300"
                 />
               </a>
 
@@ -128,7 +122,7 @@ function Slider() {
                 <img
                   src={github}
                   alt="GitHub"
-                  className="w-9 h-9 sm:w-10 sm:h-10 object-cover rounded-full hover:scale-110 transition"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover hover:scale-110 transition duration-300"
                 />
               </a>
 
@@ -139,7 +133,7 @@ function Slider() {
                 <img
                   src={email}
                   alt="Email"
-                  className="w-9 h-9 sm:w-10 sm:h-10 object-cover rounded-lg hover:scale-110 transition"
+                  className="w-9 h-9 sm:w-10 sm:h-10 object-contain hover:scale-110 transition duration-300"
                 />
               </a>
 
@@ -148,20 +142,20 @@ function Slider() {
           </div>
 
           {/* Right Side - Profile Image */}
-          <div className="flex justify-center items-center order-1 lg:order-2">
+          <div className="flex justify-center items-center mt-6 lg:mt-0">
 
             <div className="relative">
 
               {/* Glow Effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-blue-600 blur-3xl opacity-30 rounded-full" />
+              <div className="absolute inset-0 bg-gradient-to-l from-blue-300 to-blue-500 blur-3xl opacity-30 rounded-full" />
 
               {/* Profile Circle */}
               <div className="relative p-2 sm:p-3 md:p-4 rounded-full border-2 border-blue-900 shadow-2xl">
 
                 <img
                   src={profile}
-                  alt="Sundar Raj"
-                  className="w-44 h-44 xs:w-52 xs:h-52 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 object-cover rounded-full"
+                  alt="Sundar Raj - Full Stack Developer"
+                  className="w-52 h-52 min-[375px]:w-60 min-[375px]:h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 object-cover rounded-full"
                 />
 
               </div>
