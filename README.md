@@ -1,16 +1,8 @@
-# React + Vite
+# Sundararaj's Portfolio
+<img width="1571" height="781" alt="image" src="https://github.com/user-attachments/assets/1cd3fbbc-b0ba-4c7e-bcf8-c625e1ff6914" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## PHP / Laravel Developer
+Experienced PHP / Laravel with 4+ years of expertise in designing, developing, and maintaining
+scalable web applications. Proficient in PHP, Laravel, JavaScript, MySQL, and REST API with hands-on
+experience in payment gateway integration, data analytics, and production support. Proven ability to
+collaborate with cross-functional teams and deliver high-performance, business-driven solutions
